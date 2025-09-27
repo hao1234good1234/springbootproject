@@ -1,0 +1,6 @@
+app:
+  mysql:
+    datasource:
+      username: root
+      password: 123456
+

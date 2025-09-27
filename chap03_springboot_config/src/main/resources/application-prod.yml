@@ -1,0 +1,44 @@
+hero:
+  id: 2
+  age: ${random.int(100)}
+  name: lisi
+  birth: 2019/03/01
+  hobby:
+    - swimming
+    - reading
+    - running
+    - coding
+  list:
+    - l1
+    - l2
+    - l3
+    - l4
+  set:
+    - s1
+    - s2
+    - s3
+    - s4
+  map:
+    k1: v1
+    k2: v2
+  user:
+    id: 1
+    name: suhe
+  user-list:
+    - id: 1
+      name: hahaprod
+    - id: 3
+      name: heheprod
+  user-map:
+    user1:
+      id: 4
+      name: lalaprod
+    user2:
+      id: 6
+      name: kakaprod
+server:
+  port: 9091
+
+third:
+  name: lisi
+  age: ${random.int(100)}

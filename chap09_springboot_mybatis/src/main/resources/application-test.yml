@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    type: com.alibaba.druid.pool.DruidDataSource
+    druid:
+      driver-class-name: com.mysql.cj.jdbc.Driver
+      url: jdbc:mysql://localhost:3306/my_local_data?useUnicode=true&characterEncoding=utf8&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai
+      username: root
+      password: 123456
+      max-active: 20
+      max-wait: 6000
+      min-idle: 5
+logging:
+  level:
+    com.happy.mapper : debug
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  mapper-locations:
+    - classpath:mapper/*Mapper.xml
+  type-aliases-package: com.happy.model
+
+dynamic:
+  task:
+    cron: 0 36 14 * * ? #????? 12:50 ??
+
+

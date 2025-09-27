@@ -1,0 +1,20 @@
+---
+spring:
+  profiles:
+    active: dev  # 含有profiles的配置文件比config下的配置文件优先级高
+  config:
+    import:   # 配置文件合并
+      - classpath:application-mysql.yml
+      - classpath:application-redis.yml
+# 一些yml文件的小细节
+---  # yml文件分割，便于阅读
+myapp:
+#  username: 'li\nsi'  # 单引号括号内的内容原样输出
+#  username: "li\nsi"  # 双引号括号内的内容转义
+  username: |  # |内的内容原格式输出
+      li
+      si
+  age: ${random.int(100)}
+  email: lisi@163.com
+  gender: true
+
